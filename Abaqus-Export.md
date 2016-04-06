@@ -3,7 +3,7 @@ Four files are required for the exporting of data from Abaqus:
 - run_outputs 
 The only file that needs to be opened and edited. The .odb file location and the location for the outputting of the text files must be manually input to the code where prompted. The code then edits the other required codes based on these input strings.
 
--extract_coordinates
+- extract_coordinates
 Does not need to be edited. Creates a text file which lists all the nodal coordinates in the model.
 
 - report_time
